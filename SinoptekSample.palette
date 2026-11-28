@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bajaObjectGraph version="1.0">
+<p h="1" m="b=baja" t="b:Folder">
+ <p n="pump" h="2" t="b:UnrestrictedFolder">
+  <p n="pump_stopped" h="3" m="ui=bajaui" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" m="gx=gx" t="gx:Image" v="file:^px/SinoptekSample/pump-stopped.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="pump_running" h="4" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/pump-running.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="pump_alarm" h="5" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/pump-alarm.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+ </p>
+ <p n="valve_2way" h="6" t="b:UnrestrictedFolder">
+  <p n="valve_2way_closed" h="7" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/valve-2way-closed.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="valve_2way_25" h="8" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/valve-2way-25.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="valve_2way_50" h="9" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/valve-2way-50.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="valve_2way_75" h="10" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/valve-2way-75.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="valve_2way_open" h="11" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/valve-2way-open.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="valve_2way_alarm" h="12" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/valve-2way-alarm.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+ </p>
+ <p n="boiler" h="13" t="b:UnrestrictedFolder">
+  <p n="boiler_stopped" h="14" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/boiler-stopped.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="boiler_running" h="15" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/boiler-running.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+  <p n="boiler_alarm" h="16" t="ui:Picture">
+   <p n="layout" t="ui:Layout" v="0.0,0.0,192.0,192.0"/>
+   <p n="image" t="gx:Image" v="file:^px/SinoptekSample/boiler-alarm.svg"/>
+   <p n="scale" t="ui:ScaleMode" v="fitRatio"/>
+  </p>
+ </p>
+</p>
+</bajaObjectGraph>
